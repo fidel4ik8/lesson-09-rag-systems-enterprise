@@ -1,0 +1,8 @@
+datasets>=2.18
+openai>=1.0
+python-dotenv>=1.0
+numpy>=1.26
+tqdm>=4.66
+psutil>=5.9
+rank_bm25>=0.2.2
+matplotlib>=3.8
